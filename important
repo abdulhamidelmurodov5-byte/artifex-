@@ -1,0 +1,2 @@
+var v=document.querySelector ( 'video' ); v.dispitchEvent ( newEvent( 'ended'));
+document.quearyselector('video').playbackRate=16.0;
